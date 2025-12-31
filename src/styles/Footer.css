@@ -1,0 +1,27 @@
+.footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 30px;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.socials {
+  margin-top: 10px;
+}
+
+.socials a {
+  margin: 0 10px;
+  color: #ffd700;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}

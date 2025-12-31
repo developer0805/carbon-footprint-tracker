@@ -1,0 +1,79 @@
+/* src/styles/login.css */
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  font-family: 'Inter', sans-serif;
+}
+
+.login-card {
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+}
+
+.login-card h1 {
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+  color: #2d3436;
+}
+
+.login-card p {
+  margin-bottom: 30px;
+  color: #636e72;
+  font-size: 0.9rem;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-card input:focus {
+  border-color: #00b894;
+  box-shadow: 0 0 5px #00b894;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #00b894, #55efc4);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: linear-gradient(135deg, #55efc4, #00b894);
+}
+
+.signup-text {
+  margin-top: 20px;
+  font-size: 0.85rem;
+}
+
+.signup-text a {
+  color: #00b894;
+  font-weight: 600;
+}
+

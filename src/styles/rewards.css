@@ -1,0 +1,391 @@
+/* src/styles/rewards.css */
+.rewards-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f0fff4 0%, #e6f9f5 100%);
+  min-height: 100vh;
+}
+
+.rewards-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.rewards-header h1 {
+  font-size: 3rem;
+  color: #2d3748;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #4a5568;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.spinner {
+  border: 4px solid #e2e8f0;
+  border-top: 4px solid #00b894;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Error Box */
+.error-box {
+  background: #fed7d7;
+  color: #c53030;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 40px auto;
+  max-width: 500px;
+}
+
+.retry-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.retry-btn:hover {
+  background: #00a085;
+  transform: translateY(-2px);
+}
+
+/* Stats Grid */
+.rewards-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.points-card:hover {
+  border-color: #00b894;
+}
+
+.level-card:hover {
+  border-color: #0984e3;
+}
+
+.streak-card:hover {
+  border-color: #fd79a8;
+}
+
+.badge-card:hover {
+  border-color: #fdcb6e;
+}
+
+.stat-icon {
+  font-size: 3.5rem;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-content h3 {
+  font-size: 1rem;
+  color: #718096;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin: 5px 0;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #a0aec0;
+}
+
+/* Progress Section */
+.progress-section {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.progress-header h2 {
+  color: #2d3748;
+  font-size: 1.8rem;
+}
+
+.progress-text {
+  color: #00b894;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.progress-bar-container {
+  height: 40px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00b894, #00cec9);
+  border-radius: 20px;
+  transition: width 0.8s ease;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 15px;
+  box-shadow: 0 2px 10px rgba(0, 184, 148, 0.3);
+}
+
+.progress-percentage {
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.progress-info {
+  text-align: center;
+  color: #4a5568;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* Milestones Section */
+.milestones-section {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.milestones-section h2 {
+  color: #2d3748;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.milestones-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.milestone {
+  background: linear-gradient(135deg, #f7fafc, #edf2f7);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid #e2e8f0;
+}
+
+.milestone.achieved {
+  background: linear-gradient(135deg, #d4f7ed, #c6f6e9);
+  border-color: #00b894;
+}
+
+.milestone.locked {
+  opacity: 0.5;
+  filter: grayscale(100%);
+}
+
+.milestone:hover:not(.locked) {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.milestone-icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.milestone h4 {
+  color: #2d3748;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.milestone p {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* Earn Points Section */
+.earn-points-section {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.earn-points-section h2 {
+  color: #2d3748;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.points-list {
+  display: grid;
+  gap: 20px;
+}
+
+.point-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #f7fafc;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.point-item:hover {
+  background: #edf2f7;
+  transform: translateX(5px);
+}
+
+.point-icon {
+  font-size: 2.5rem;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.point-info h4 {
+  color: #2d3748;
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.point-info p {
+  color: #00b894;
+  font-weight: bold;
+}
+
+/* Action Buttons */
+.rewards-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.action-btn {
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  text-align: center;
+  min-width: 250px;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #00b894, #00cec9);
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 184, 148, 0.3);
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 184, 148, 0.4);
+}
+
+.secondary-btn {
+  background: white;
+  color: #00b894;
+  border: 2px solid #00b894;
+}
+
+.secondary-btn:hover {
+  background: #00b894;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .rewards-header h1 {
+    font-size: 2rem;
+  }
+
+  .rewards-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .rewards-actions {
+    flex-direction: column;
+  }
+
+  .action-btn {
+    width: 100%;
+  }
+
+  .milestones-grid {
+    grid-template-columns: 1fr;
+  }
+}
